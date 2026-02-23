@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Chellakutty 💖</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h1>Welcome Chellakutty 💖</h1>
+        <p id="greeting"></p>
+
+        <button class="main-btn" onclick="openModal()">
+            Click here – Your Chellakutty wants to Say Something 💌
+        </button>
+
+        <h3 class="mee-too">Mee too 💭</h3>
+
+        <textarea id="loveMessage" placeholder="Tell me what you feel..."></textarea>
+
+        <button class="send-btn" onclick="sendLoveMessage()">
+            Send to My Heart 💕
+        </button>
+    </div>
+
+</div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+    <div class="modal-box">
+        <h2 id="customMessage">I Love You Chellakutty 💖</h2>
+
+        <div class="button-group">
+            <button class="love-btn" onclick="loveYou()">I Love You 💕</button>
+            <button class="love-btn outline" onclick="loveYouMore()">I Love You More 😌</button>
+        </div>
+
+        <button class="back-btn" onclick="closeModal()">Go Back 💞</button>
+    </div>
+</div>
+
+<div class="popup" id="popup">
+    This message has touched your Chellakutty's heart 💖
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

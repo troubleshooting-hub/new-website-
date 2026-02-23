@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #ffb6d9, #ff4fa3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 25px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+#greeting {
+    margin-bottom: 20px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.main-btn,
+.send-btn {
+    background: white;
+    color: #ff4fa3;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    margin: 15px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-btn:hover,
+.send-btn:hover {
+    background: #ff4fa3;
+    color: white;
+    transform: scale(1.05);
+}
+
+.mee-too {
+    margin-top: 20px;
+}
+
+textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 15px;
+    border: none;
+    margin-top: 10px;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-box {
+    background: white;
+    color: #ff4fa3;
+    padding: 30px;
+    border-radius: 20px;
+    width: 350px;
+    text-align: center;
+    animation: fadeIn 0.4s ease;
+}
+
+.button-group {
+    margin-top: 20px;
+}
+
+.love-btn {
+    background: #ff4fa3;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    margin: 8px;
+    cursor: pointer;
+}
+
+.love-btn.outline {
+    background: transparent;
+    border: 2px solid #ff4fa3;
+    color: #ff4fa3;
+}
+
+.back-btn {
+    margin-top: 15px;
+    background: #ff4fa3;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.popup {
+    position: fixed;
+    bottom: 30px;
+    background: white;
+    color: #ff4fa3;
+    padding: 12px 25px;
+    border-radius: 30px;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.popup.show {
+    opacity: 1;
+}
+
+/* Floating Love Effect */
+.love-float {
+    position: fixed;
+    font-size: 22px;
+    animation: floatUp 3s ease forwards;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-150px) scale(1.5);
+        opacity: 0;
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
